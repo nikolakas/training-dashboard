@@ -1,93 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T10:59:14Z",
-  "date": "2026-12-08",
+  "generated_at": "2026-12-09T10:20:07Z",
+  "date": "2026-12-09",
   "lookback_days": 28,
   "history_days": 90,
-  "sessions_analyzed": 19,
+  "sessions_analyzed": 18,
   "sections": {
     "suggestions": [
-      {
-        "exercise": "Bench Press (Barbell)",
-        "category": "chest",
-        "is_compound": true,
-        "zone": "compound target RPE 9-10",
-        "last_date": "2026-11-26",
-        "current_weight_kg": 120,
-        "current_reps": 4,
-        "current_sets": 6,
-        "current_rpe": null,
-        "increment_kg": 5,
-        "increment_source": "history",
-        "previous": {
-          "date": "2026-11-23",
-          "weight_kg": 120,
-          "reps": 3,
-          "sets": 5,
-          "rpe": null
-        },
-        "type": "note",
-        "proposed_weight_kg": null,
-        "action": "Hold",
-        "target_text": "120 kg",
-        "delta_kg": 0,
-        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
-        "detail": "Trending up (2026-11-23: 120kg x3 -> 2026-11-26: 120kg x4). No RPE logged - log RPE next time for a sharper suggestion."
-      },
-      {
-        "exercise": "Single Arm Lateral Raise (Cable)",
-        "category": "shoulders",
-        "is_compound": false,
-        "zone": "accessory target RPE 7-9",
-        "last_date": "2026-12-04",
-        "current_weight_kg": 10,
-        "current_reps": 10,
-        "current_sets": 8,
-        "current_rpe": null,
-        "increment_kg": 2.5,
-        "increment_source": "history",
-        "previous": {
-          "date": "2026-12-01",
-          "weight_kg": 5,
-          "reps": 10,
-          "sets": 6,
-          "rpe": null
-        },
-        "type": "note",
-        "proposed_weight_kg": null,
-        "action": "Hold",
-        "target_text": "10 kg",
-        "delta_kg": 0,
-        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
-        "detail": "Trending up (2026-12-01: 5kg x10 -> 2026-12-04: 10kg x10). No RPE logged - log RPE next time for a sharper suggestion."
-      },
-      {
-        "exercise": "Triceps Rope Pushdown",
-        "category": "triceps",
-        "is_compound": false,
-        "zone": "accessory target RPE 7-9",
-        "last_date": "2026-12-04",
-        "current_weight_kg": 30,
-        "current_reps": 10,
-        "current_sets": 3,
-        "current_rpe": null,
-        "increment_kg": 5,
-        "increment_source": "history",
-        "previous": {
-          "date": "2026-12-01",
-          "weight_kg": 25,
-          "reps": 15,
-          "sets": 3,
-          "rpe": null
-        },
-        "type": "note",
-        "proposed_weight_kg": null,
-        "action": "Hold",
-        "target_text": "30 kg",
-        "delta_kg": 0,
-        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
-        "detail": "Trending up (2026-12-01: 25kg x15 -> 2026-12-04: 30kg x10). No RPE logged - log RPE next time for a sharper suggestion."
-      },
       {
         "exercise": "Hack Squat (Machine)",
         "category": "quads",
@@ -170,6 +89,33 @@
         "detail": "Trending up (2026-11-21: 14kg x8 -> 2026-12-03: 16kg x8). No RPE logged - log RPE next time for a sharper suggestion."
       },
       {
+        "exercise": "Bench Press (Barbell)",
+        "category": "chest",
+        "is_compound": true,
+        "zone": "compound target RPE 9-10",
+        "last_date": "2026-11-26",
+        "current_weight_kg": 120,
+        "current_reps": 4,
+        "current_sets": 6,
+        "current_rpe": null,
+        "increment_kg": 5,
+        "increment_source": "history",
+        "previous": {
+          "date": "2026-11-23",
+          "weight_kg": 120,
+          "reps": 3,
+          "sets": 5,
+          "rpe": null
+        },
+        "type": "note",
+        "proposed_weight_kg": null,
+        "action": "Hold",
+        "target_text": "120 kg",
+        "delta_kg": 0,
+        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
+        "detail": "Trending up (2026-11-23: 120kg x3 -> 2026-11-26: 120kg x4). No RPE logged - log RPE next time for a sharper suggestion."
+      },
+      {
         "exercise": "Straight Arm Lat Pulldown (Cable)",
         "category": "back",
         "is_compound": false,
@@ -195,6 +141,33 @@
         "delta_kg": 0,
         "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
         "detail": "Trending up (2026-11-19: 35kg x8 -> 2026-11-28: 35kg x12). No RPE logged - log RPE next time for a sharper suggestion."
+      },
+      {
+        "exercise": "Single Arm Lateral Raise (Cable)",
+        "category": "shoulders",
+        "is_compound": false,
+        "zone": "accessory target RPE 7-9",
+        "last_date": "2026-12-04",
+        "current_weight_kg": 10,
+        "current_reps": 10,
+        "current_sets": 8,
+        "current_rpe": null,
+        "increment_kg": 2.5,
+        "increment_source": "history",
+        "previous": {
+          "date": "2026-12-01",
+          "weight_kg": 5,
+          "reps": 10,
+          "sets": 6,
+          "rpe": null
+        },
+        "type": "note",
+        "proposed_weight_kg": null,
+        "action": "Hold",
+        "target_text": "10 kg",
+        "delta_kg": 0,
+        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
+        "detail": "Trending up (2026-12-01: 5kg x10 -> 2026-12-04: 10kg x10). No RPE logged - log RPE next time for a sharper suggestion."
       },
       {
         "exercise": "Bicep Curl (Cable)",
@@ -249,6 +222,33 @@
         "delta_kg": 0,
         "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
         "detail": "Trending up (2026-11-22: 25kg x8 -> 2026-11-27: 25kg x12). No RPE logged - log RPE next time for a sharper suggestion."
+      },
+      {
+        "exercise": "Triceps Rope Pushdown",
+        "category": "triceps",
+        "is_compound": false,
+        "zone": "accessory target RPE 7-9",
+        "last_date": "2026-12-04",
+        "current_weight_kg": 30,
+        "current_reps": 10,
+        "current_sets": 3,
+        "current_rpe": null,
+        "increment_kg": 5,
+        "increment_source": "history",
+        "previous": {
+          "date": "2026-12-01",
+          "weight_kg": 25,
+          "reps": 15,
+          "sets": 3,
+          "rpe": null
+        },
+        "type": "note",
+        "proposed_weight_kg": null,
+        "action": "Hold",
+        "target_text": "30 kg",
+        "delta_kg": 0,
+        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
+        "detail": "Trending up (2026-12-01: 25kg x15 -> 2026-12-04: 30kg x10). No RPE logged - log RPE next time for a sharper suggestion."
       },
       {
         "exercise": "Face Pull",
@@ -1332,25 +1332,17 @@
       "Hanging lat stretch or child's pose reach, 2-3x30s"
     ],
     "volume": {
-      "chest": 91,
-      "shoulders": 35,
-      "triceps": 24,
-      "other": 45,
       "quads": 51,
       "hamstrings": 12,
+      "chest": 75,
       "back": 95,
-      "biceps": 61
+      "biceps": 61,
+      "shoulders": 29,
+      "other": 41,
+      "triceps": 21
     },
     "compound_history": {
       "Bench Press (Barbell)": [
-        {
-          "date": "2026-09-09",
-          "top_weight_kg": 120,
-          "reps": 3,
-          "sets": 5,
-          "avg_rpe": null,
-          "est_1rm_kg": 132.0
-        },
         {
           "date": "2026-09-14",
           "top_weight_kg": 120,
@@ -2790,7 +2782,7 @@
     },
     "volume_battle": {
       "by_day_type": {
-        "Push": 150,
+        "Push": 125,
         "Pull": 156,
         "Legs": 63
       },
