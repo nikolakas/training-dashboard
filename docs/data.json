@@ -1,39 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T07:00:20Z",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-25T06:00:18Z",
+  "date": "2026-12-25",
   "lookback_days": 28,
   "history_days": 90,
-  "sessions_analyzed": 20,
+  "sessions_analyzed": 19,
   "sections": {
     "suggestions": [
-      {
-        "exercise": "Single Arm Lateral Raise (Cable)",
-        "category": "shoulders",
-        "is_compound": false,
-        "zone": "accessory target RPE 7-9",
-        "last_date": "2026-12-22",
-        "current_weight_kg": 10,
-        "current_reps": 6,
-        "current_sets": 6,
-        "current_rpe": null,
-        "increment_kg": 2.5,
-        "increment_source": "history",
-        "previous": {
-          "date": "2026-12-18",
-          "weight_kg": 7.5,
-          "reps": 10,
-          "sets": 6,
-          "rpe": null
-        },
-        "type": "note",
-        "proposed_weight_kg": null,
-        "action": "Hold",
-        "target_text": "10 kg",
-        "delta_kg": 0,
-        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
-        "detail": "Trending up (2026-12-18: 7.5kg x10 -> 2026-12-22: 10kg x6). No RPE logged - log RPE next time for a sharper suggestion."
-      },
       {
         "exercise": "Triceps Rope Pushdown",
         "category": "triceps",
@@ -87,6 +60,33 @@
         "delta_kg": 0,
         "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
         "detail": "Trending up (2026-12-01: 3kg x12 -> 2026-12-09: 4kg x12). No RPE logged - log RPE next time for a sharper suggestion."
+      },
+      {
+        "exercise": "Single Arm Lateral Raise (Cable)",
+        "category": "shoulders",
+        "is_compound": false,
+        "zone": "accessory target RPE 7-9",
+        "last_date": "2026-12-22",
+        "current_weight_kg": 10,
+        "current_reps": 6,
+        "current_sets": 6,
+        "current_rpe": null,
+        "increment_kg": 2.5,
+        "increment_source": "history",
+        "previous": {
+          "date": "2026-12-18",
+          "weight_kg": 7.5,
+          "reps": 10,
+          "sets": 6,
+          "rpe": null
+        },
+        "type": "note",
+        "proposed_weight_kg": null,
+        "action": "Hold",
+        "target_text": "10 kg",
+        "delta_kg": 0,
+        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
+        "detail": "Trending up (2026-12-18: 7.5kg x10 -> 2026-12-22: 10kg x6). No RPE logged - log RPE next time for a sharper suggestion."
       },
       {
         "exercise": "Single Arm Triceps Pushdown (Cable)",
@@ -174,18 +174,18 @@
         "category": "hamstrings",
         "is_compound": true,
         "zone": "compound target RPE 9-10",
-        "last_date": "2026-12-17",
+        "last_date": "2026-12-23",
         "current_weight_kg": 120,
-        "current_reps": 4,
+        "current_reps": 6,
         "current_sets": 4,
         "current_rpe": null,
         "increment_kg": 10,
         "increment_source": "history",
         "previous": {
-          "date": "2026-12-12",
-          "weight_kg": 110,
-          "reps": 8,
-          "sets": 5,
+          "date": "2026-12-17",
+          "weight_kg": 120,
+          "reps": 4,
+          "sets": 4,
           "rpe": null
         },
         "type": "note",
@@ -194,23 +194,23 @@
         "target_text": "120 kg",
         "delta_kg": 0,
         "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
-        "detail": "Trending up (2026-12-12: 110kg x8 -> 2026-12-17: 120kg x4). No RPE logged - log RPE next time for a sharper suggestion."
+        "detail": "Trending up (2026-12-17: 120kg x4 -> 2026-12-23: 120kg x6). No RPE logged - log RPE next time for a sharper suggestion."
       },
       {
         "exercise": "Bulgarian Split Squat (Dumbbell)",
         "category": "quads",
         "is_compound": false,
         "zone": "accessory target RPE 7-9",
-        "last_date": "2026-12-17",
-        "current_weight_kg": 36,
+        "last_date": "2026-12-23",
+        "current_weight_kg": 40,
         "current_reps": 8,
         "current_sets": 4,
         "current_rpe": null,
         "increment_kg": 2,
         "increment_source": "history",
         "previous": {
-          "date": "2026-12-12",
-          "weight_kg": 16,
+          "date": "2026-12-17",
+          "weight_kg": 36,
           "reps": 8,
           "sets": 4,
           "rpe": null
@@ -218,10 +218,37 @@
         "type": "note",
         "proposed_weight_kg": null,
         "action": "Hold",
-        "target_text": "36 kg",
+        "target_text": "40 kg",
         "delta_kg": 0,
         "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
-        "detail": "Trending up (2026-12-12: 16kg x8 -> 2026-12-17: 36kg x8). No RPE logged - log RPE next time for a sharper suggestion."
+        "detail": "Trending up (2026-12-17: 36kg x8 -> 2026-12-23: 40kg x8). No RPE logged - log RPE next time for a sharper suggestion."
+      },
+      {
+        "exercise": "Cossack Squat",
+        "category": "quads",
+        "is_compound": false,
+        "zone": "accessory target RPE 7-9",
+        "last_date": "2026-12-23",
+        "current_weight_kg": 20,
+        "current_reps": 8,
+        "current_sets": 4,
+        "current_rpe": null,
+        "increment_kg": 2,
+        "increment_source": "history",
+        "previous": {
+          "date": "2026-12-17",
+          "weight_kg": 18,
+          "reps": 8,
+          "sets": 4,
+          "rpe": null
+        },
+        "type": "note",
+        "proposed_weight_kg": null,
+        "action": "Hold",
+        "target_text": "20 kg",
+        "delta_kg": 0,
+        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
+        "detail": "Trending up (2026-12-17: 18kg x8 -> 2026-12-23: 20kg x8). No RPE logged - log RPE next time for a sharper suggestion."
       },
       {
         "exercise": "Incline Bench Press (Dumbbell)",
@@ -252,6 +279,44 @@
       }
     ],
     "recent_sessions": [
+      {
+        "date": "2026-12-23",
+        "title": "LEGS Tennis focused",
+        "day_type": "Legs",
+        "exercise_count": 5,
+        "exercises": [
+          {
+            "title": "Squat (Barbell)",
+            "sets": 4,
+            "top_weight_kg": 100,
+            "top_reps": 8
+          },
+          {
+            "title": "Box Jump",
+            "sets": 3,
+            "top_weight_kg": null,
+            "top_reps": null
+          },
+          {
+            "title": "Romanian Deadlift (Barbell)",
+            "sets": 4,
+            "top_weight_kg": 120,
+            "top_reps": 6
+          },
+          {
+            "title": "Bulgarian Split Squat (Dumbbell)",
+            "sets": 4,
+            "top_weight_kg": 40,
+            "top_reps": 8
+          },
+          {
+            "title": "Cossack Squat",
+            "sets": 4,
+            "top_weight_kg": 20,
+            "top_reps": 8
+          }
+        ]
+      },
       {
         "date": "2026-12-22",
         "title": "PUSH CLAUDE",
@@ -545,38 +610,6 @@
             "sets": 2,
             "top_weight_kg": 40,
             "top_reps": 10
-          }
-        ]
-      },
-      {
-        "date": "2026-12-12",
-        "title": "LEGS CLAUDE",
-        "day_type": "Legs",
-        "exercise_count": 4,
-        "exercises": [
-          {
-            "title": "Hack Squat (Machine)",
-            "sets": 4,
-            "top_weight_kg": 155.5,
-            "top_reps": 6
-          },
-          {
-            "title": "Romanian Deadlift (Barbell)",
-            "sets": 5,
-            "top_weight_kg": 110,
-            "top_reps": 8
-          },
-          {
-            "title": "Bulgarian Split Squat (Dumbbell)",
-            "sets": 4,
-            "top_weight_kg": 16,
-            "top_reps": 8
-          },
-          {
-            "title": "Cossack Squat",
-            "sets": 4,
-            "top_weight_kg": 18,
-            "top_reps": 8
           }
         ]
       }
@@ -1197,13 +1230,13 @@
       "Bulgarian Split Squat (Dumbbell)": {
         "increment_kg": 2,
         "source": "history",
-        "changes_used": 7,
+        "changes_used": 8,
         "category_default_kg": 5.0
       },
       "Cossack Squat": {
         "increment_kg": 2,
         "source": "history",
-        "changes_used": 3,
+        "changes_used": 4,
         "category_default_kg": 5.0
       },
       "Incline Bench Press (Smith Machine)": {
@@ -1301,103 +1334,20 @@
       "flag": "You've trained 4 days in a row and recent average RPE is unknown (no RPE logged). Consider a rest day before your next session."
     },
     "stretches": [
-      "Doorway pec stretch, 3x30s per side",
-      "Overhead triceps stretch, 3x30s per side",
-      "Cross-body shoulder stretch + doorway anterior delt stretch"
+      "Standing quad stretch, 3x30s per side",
+      "Standing or seated forward fold, 3x30s"
     ],
     "volume": {
-      "quads": 45,
-      "other": 70,
-      "biceps": 68,
-      "chest": 86,
-      "shoulders": 46,
+      "biceps": 65,
       "triceps": 30,
+      "other": 67,
       "back": 87,
-      "hamstrings": 13
+      "chest": 77,
+      "shoulders": 42,
+      "quads": 50,
+      "hamstrings": 17
     },
     "compound_history": {
-      "Romanian Deadlift (Barbell)": [
-        {
-          "date": "2026-09-25",
-          "top_weight_kg": 100,
-          "reps": 6,
-          "sets": 2,
-          "avg_rpe": null,
-          "est_1rm_kg": 120.0
-        },
-        {
-          "date": "2026-10-07",
-          "top_weight_kg": 100,
-          "reps": 8,
-          "sets": 3,
-          "avg_rpe": null,
-          "est_1rm_kg": 126.7
-        },
-        {
-          "date": "2026-10-23",
-          "top_weight_kg": 100,
-          "reps": 8,
-          "sets": 4,
-          "avg_rpe": null,
-          "est_1rm_kg": 126.7
-        },
-        {
-          "date": "2026-10-29",
-          "top_weight_kg": 110,
-          "reps": 6,
-          "sets": 4,
-          "avg_rpe": null,
-          "est_1rm_kg": 132.0
-        },
-        {
-          "date": "2026-11-05",
-          "top_weight_kg": 110,
-          "reps": 12,
-          "sets": 4,
-          "avg_rpe": null,
-          "est_1rm_kg": 154.0
-        },
-        {
-          "date": "2026-11-12",
-          "top_weight_kg": 120,
-          "reps": 6,
-          "sets": 4,
-          "avg_rpe": null,
-          "est_1rm_kg": 144.0
-        },
-        {
-          "date": "2026-11-21",
-          "top_weight_kg": 120,
-          "reps": 6,
-          "sets": 4,
-          "avg_rpe": null,
-          "est_1rm_kg": 144.0
-        },
-        {
-          "date": "2026-12-03",
-          "top_weight_kg": 120,
-          "reps": 8,
-          "sets": 4,
-          "avg_rpe": null,
-          "est_1rm_kg": 152.0
-        },
-        {
-          "date": "2026-12-12",
-          "top_weight_kg": 110,
-          "reps": 8,
-          "sets": 5,
-          "avg_rpe": null,
-          "est_1rm_kg": 139.3
-        },
-        {
-          "date": "2026-12-17",
-          "top_weight_kg": 120,
-          "reps": 4,
-          "sets": 4,
-          "avg_rpe": null,
-          "est_1rm_kg": 136.0
-        }
-      ],
       "Bench Press (Barbell)": [
         {
           "date": "2026-09-29",
@@ -1585,6 +1535,88 @@
           "avg_rpe": null,
           "est_1rm_kg": 197.0
         }
+      ],
+      "Romanian Deadlift (Barbell)": [
+        {
+          "date": "2026-10-07",
+          "top_weight_kg": 100,
+          "reps": 8,
+          "sets": 3,
+          "avg_rpe": null,
+          "est_1rm_kg": 126.7
+        },
+        {
+          "date": "2026-10-23",
+          "top_weight_kg": 100,
+          "reps": 8,
+          "sets": 4,
+          "avg_rpe": null,
+          "est_1rm_kg": 126.7
+        },
+        {
+          "date": "2026-10-29",
+          "top_weight_kg": 110,
+          "reps": 6,
+          "sets": 4,
+          "avg_rpe": null,
+          "est_1rm_kg": 132.0
+        },
+        {
+          "date": "2026-11-05",
+          "top_weight_kg": 110,
+          "reps": 12,
+          "sets": 4,
+          "avg_rpe": null,
+          "est_1rm_kg": 154.0
+        },
+        {
+          "date": "2026-11-12",
+          "top_weight_kg": 120,
+          "reps": 6,
+          "sets": 4,
+          "avg_rpe": null,
+          "est_1rm_kg": 144.0
+        },
+        {
+          "date": "2026-11-21",
+          "top_weight_kg": 120,
+          "reps": 6,
+          "sets": 4,
+          "avg_rpe": null,
+          "est_1rm_kg": 144.0
+        },
+        {
+          "date": "2026-12-03",
+          "top_weight_kg": 120,
+          "reps": 8,
+          "sets": 4,
+          "avg_rpe": null,
+          "est_1rm_kg": 152.0
+        },
+        {
+          "date": "2026-12-12",
+          "top_weight_kg": 110,
+          "reps": 8,
+          "sets": 5,
+          "avg_rpe": null,
+          "est_1rm_kg": 139.3
+        },
+        {
+          "date": "2026-12-17",
+          "top_weight_kg": 120,
+          "reps": 4,
+          "sets": 4,
+          "avg_rpe": null,
+          "est_1rm_kg": 136.0
+        },
+        {
+          "date": "2026-12-23",
+          "top_weight_kg": 120,
+          "reps": 6,
+          "sets": 4,
+          "avg_rpe": null,
+          "est_1rm_kg": 144.0
+        }
       ]
     },
     "research": {
@@ -1632,7 +1664,7 @@
     "streak": {
       "current_streak_weeks": 13,
       "sessions_per_good_week": 3,
-      "current_week_sessions": 2,
+      "current_week_sessions": 3,
       "weeks": [
         {
           "year": 2026,
@@ -1703,8 +1735,8 @@
         {
           "year": 2026,
           "week": 52,
-          "sessions": 2,
-          "good": false
+          "sessions": 3,
+          "good": true
         }
       ]
     },
@@ -2268,6 +2300,15 @@
         "date": "2025-11-06"
       },
       {
+        "exercise": "Bulgarian Split Squat (Dumbbell)",
+        "category": "quads",
+        "is_compound": false,
+        "weight_kg": 40,
+        "reps": 8,
+        "est_1rm_kg": 50.7,
+        "date": "2026-12-23"
+      },
+      {
         "exercise": "Aperture Laterali (Macchina)",
         "category": "other",
         "is_compound": false,
@@ -2320,15 +2361,6 @@
         "reps": 16,
         "est_1rm_kg": 46.0,
         "date": "2025-10-31"
-      },
-      {
-        "exercise": "Bulgarian Split Squat (Dumbbell)",
-        "category": "quads",
-        "is_compound": false,
-        "weight_kg": 36,
-        "reps": 8,
-        "est_1rm_kg": 45.6,
-        "date": "2026-12-17"
       },
       {
         "exercise": "Cable Crunch",
@@ -2547,6 +2579,15 @@
         "date": "2026-07-12"
       },
       {
+        "exercise": "Cossack Squat",
+        "category": "quads",
+        "is_compound": false,
+        "weight_kg": 20,
+        "reps": 8,
+        "est_1rm_kg": 25.3,
+        "date": "2026-12-23"
+      },
+      {
         "exercise": "Hammer Curl (Dumbbell)",
         "category": "biceps",
         "is_compound": false,
@@ -2581,15 +2622,6 @@
         "reps": 9,
         "est_1rm_kg": 23.4,
         "date": "2026-09-14"
-      },
-      {
-        "exercise": "Cossack Squat",
-        "category": "quads",
-        "is_compound": false,
-        "weight_kg": 18,
-        "reps": 8,
-        "est_1rm_kg": 22.8,
-        "date": "2026-12-12"
       },
       {
         "exercise": "Reverse Fly Single Arm (Cable)",
@@ -2773,17 +2805,17 @@
       }
     ],
     "day_type": {
-      "inferred": "Push",
+      "inferred": "Legs",
       "soundtrack": {
-        "album": "Yeezus",
-        "artist": "Kanye West"
+        "album": "To Pimp a Butterfly",
+        "artist": "Kendrick Lamar"
       }
     },
     "volume_battle": {
       "by_day_type": {
-        "Push": 162,
-        "Pull": 155,
-        "Legs": 58
+        "Push": 149,
+        "Pull": 152,
+        "Legs": 67
       },
       "groups": {
         "Push": [
