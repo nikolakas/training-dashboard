@@ -1,39 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T06:00:18Z",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T06:00:19Z",
+  "date": "2026-12-26",
   "lookback_days": 28,
   "history_days": 90,
-  "sessions_analyzed": 19,
+  "sessions_analyzed": 18,
   "sections": {
     "suggestions": [
-      {
-        "exercise": "Triceps Rope Pushdown",
-        "category": "triceps",
-        "is_compound": false,
-        "zone": "accessory target RPE 7-9",
-        "last_date": "2026-12-22",
-        "current_weight_kg": 35,
-        "current_reps": 8,
-        "current_sets": 2,
-        "current_rpe": null,
-        "increment_kg": 5,
-        "increment_source": "history",
-        "previous": {
-          "date": "2026-12-15",
-          "weight_kg": 30,
-          "reps": 10,
-          "sets": 2,
-          "rpe": null
-        },
-        "type": "note",
-        "proposed_weight_kg": null,
-        "action": "Hold",
-        "target_text": "35 kg",
-        "delta_kg": 0,
-        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
-        "detail": "Trending up (2026-12-15: 30kg x10 -> 2026-12-22: 35kg x8). No RPE logged - log RPE next time for a sharper suggestion."
-      },
       {
         "exercise": "Scaption Raise",
         "category": "other",
@@ -87,6 +60,33 @@
         "delta_kg": 0,
         "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
         "detail": "Trending up (2026-12-18: 7.5kg x10 -> 2026-12-22: 10kg x6). No RPE logged - log RPE next time for a sharper suggestion."
+      },
+      {
+        "exercise": "Triceps Rope Pushdown",
+        "category": "triceps",
+        "is_compound": false,
+        "zone": "accessory target RPE 7-9",
+        "last_date": "2026-12-22",
+        "current_weight_kg": 35,
+        "current_reps": 8,
+        "current_sets": 2,
+        "current_rpe": null,
+        "increment_kg": 5,
+        "increment_source": "history",
+        "previous": {
+          "date": "2026-12-15",
+          "weight_kg": 30,
+          "reps": 10,
+          "sets": 2,
+          "rpe": null
+        },
+        "type": "note",
+        "proposed_weight_kg": null,
+        "action": "Hold",
+        "target_text": "35 kg",
+        "delta_kg": 0,
+        "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
+        "detail": "Trending up (2026-12-15: 30kg x10 -> 2026-12-22: 35kg x8). No RPE logged - log RPE next time for a sharper suggestion."
       },
       {
         "exercise": "Single Arm Triceps Pushdown (Cable)",
@@ -1338,12 +1338,12 @@
       "Standing or seated forward fold, 3x30s"
     ],
     "volume": {
-      "biceps": 65,
-      "triceps": 30,
-      "other": 67,
       "back": 87,
+      "other": 66,
       "chest": 77,
       "shoulders": 42,
+      "triceps": 23,
+      "biceps": 51,
       "quads": 50,
       "hamstrings": 17
     },
@@ -2813,8 +2813,8 @@
     },
     "volume_battle": {
       "by_day_type": {
-        "Push": 149,
-        "Pull": 152,
+        "Push": 142,
+        "Pull": 138,
         "Legs": 67
       },
       "groups": {
