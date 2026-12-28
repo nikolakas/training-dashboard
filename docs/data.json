@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T06:00:19Z",
-  "date": "2026-12-26",
+  "generated_at": "2026-12-28T11:32:05Z",
+  "date": "2026-12-28",
   "lookback_days": 28,
   "history_days": 90,
-  "sessions_analyzed": 18,
+  "sessions_analyzed": 17,
   "sections": {
     "suggestions": [
       {
@@ -1334,15 +1334,15 @@
       "flag": "You've trained 4 days in a row and recent average RPE is unknown (no RPE logged). Consider a rest day before your next session."
     },
     "stretches": [
-      "Standing quad stretch, 3x30s per side",
-      "Standing or seated forward fold, 3x30s"
+      "Standing or seated forward fold, 3x30s",
+      "Standing quad stretch, 3x30s per side"
     ],
     "volume": {
-      "back": 87,
-      "other": 66,
+      "other": 62,
       "chest": 77,
       "shoulders": 42,
       "triceps": 23,
+      "back": 78,
       "biceps": 51,
       "quads": 50,
       "hamstrings": 17
@@ -1662,9 +1662,9 @@
       ]
     },
     "streak": {
-      "current_streak_weeks": 13,
+      "current_streak_weeks": 14,
       "sessions_per_good_week": 3,
-      "current_week_sessions": 3,
+      "current_week_sessions": 0,
       "weeks": [
         {
           "year": 2026,
@@ -2814,7 +2814,7 @@
     "volume_battle": {
       "by_day_type": {
         "Push": 142,
-        "Pull": 138,
+        "Pull": 129,
         "Legs": 67
       },
       "groups": {
