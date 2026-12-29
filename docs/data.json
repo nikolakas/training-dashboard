@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T11:32:05Z",
-  "date": "2026-12-28",
+  "generated_at": "2026-12-29T10:09:15Z",
+  "date": "2026-12-29",
   "lookback_days": 28,
   "history_days": 90,
-  "sessions_analyzed": 17,
+  "sessions_analyzed": 18,
   "sections": {
     "suggestions": [
       {
@@ -12,16 +12,16 @@
         "category": "other",
         "is_compound": false,
         "zone": "accessory target RPE 7-9",
-        "last_date": "2026-12-09",
-        "current_weight_kg": 4,
+        "last_date": "2026-12-28",
+        "current_weight_kg": 5,
         "current_reps": 12,
         "current_sets": 4,
         "current_rpe": null,
         "increment_kg": 2.5,
         "increment_source": "category-default",
         "previous": {
-          "date": "2026-12-01",
-          "weight_kg": 3,
+          "date": "2026-12-09",
+          "weight_kg": 4,
           "reps": 12,
           "sets": 4,
           "rpe": null
@@ -29,10 +29,10 @@
         "type": "note",
         "proposed_weight_kg": null,
         "action": "Hold",
-        "target_text": "4 kg",
+        "target_text": "5 kg",
         "delta_kg": 0,
         "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
-        "detail": "Trending up (2026-12-01: 3kg x12 -> 2026-12-09: 4kg x12). No RPE logged - log RPE next time for a sharper suggestion."
+        "detail": "Trending up (2026-12-09: 4kg x12 -> 2026-12-28: 5kg x12). No RPE logged - log RPE next time for a sharper suggestion."
       },
       {
         "exercise": "Single Arm Lateral Raise (Cable)",
@@ -120,16 +120,16 @@
         "category": "back",
         "is_compound": false,
         "zone": "accessory target RPE 7-9",
-        "last_date": "2026-12-21",
-        "current_weight_kg": 35,
-        "current_reps": 8,
-        "current_sets": 4,
+        "last_date": "2026-12-28",
+        "current_weight_kg": 40,
+        "current_reps": 6,
+        "current_sets": 6,
         "current_rpe": null,
         "increment_kg": 2.5,
-        "increment_source": "category-default",
+        "increment_source": "history",
         "previous": {
-          "date": "2026-12-14",
-          "weight_kg": 32.5,
+          "date": "2026-12-21",
+          "weight_kg": 35,
           "reps": 8,
           "sets": 4,
           "rpe": null
@@ -137,10 +137,10 @@
         "type": "note",
         "proposed_weight_kg": null,
         "action": "Hold",
-        "target_text": "35 kg",
+        "target_text": "40 kg",
         "delta_kg": 0,
         "why": "Trending up, but no RPE logged - log RPE for a sharper call.",
-        "detail": "Trending up (2026-12-14: 32.5kg x8 -> 2026-12-21: 35kg x8). No RPE logged - log RPE next time for a sharper suggestion."
+        "detail": "Trending up (2026-12-21: 35kg x8 -> 2026-12-28: 40kg x6). No RPE logged - log RPE next time for a sharper suggestion."
       },
       {
         "exercise": "Hack Squat (Machine)",
@@ -279,6 +279,56 @@
       }
     ],
     "recent_sessions": [
+      {
+        "date": "2026-12-28",
+        "title": "PULL CLAUDE",
+        "day_type": "Pull",
+        "exercise_count": 7,
+        "exercises": [
+          {
+            "title": "Iso-Lateral High Row (Machine)",
+            "sets": 10,
+            "top_weight_kg": 65,
+            "top_reps": 8
+          },
+          {
+            "title": "T Bar Row",
+            "sets": 4,
+            "top_weight_kg": 60,
+            "top_reps": 8
+          },
+          {
+            "title": "Single Arm Cable Row",
+            "sets": 6,
+            "top_weight_kg": 40,
+            "top_reps": 6
+          },
+          {
+            "title": "Seated Cable Row - V Grip (Cable)",
+            "sets": 1,
+            "top_weight_kg": 60,
+            "top_reps": 10
+          },
+          {
+            "title": "Cable Twist (Up to down)",
+            "sets": 4,
+            "top_weight_kg": 12.5,
+            "top_reps": 10
+          },
+          {
+            "title": "Seated Incline Curl (Dumbbell)",
+            "sets": 6,
+            "top_weight_kg": 22.5,
+            "top_reps": 8
+          },
+          {
+            "title": "Scaption Raise",
+            "sets": 4,
+            "top_weight_kg": 5,
+            "top_reps": 12
+          }
+        ]
+      },
       {
         "date": "2026-12-23",
         "title": "LEGS Tennis focused",
@@ -556,62 +606,6 @@
             "top_reps": 10
           }
         ]
-      },
-      {
-        "date": "2026-12-14",
-        "title": "Pull for injured shoulder",
-        "day_type": "Pull",
-        "exercise_count": 8,
-        "exercises": [
-          {
-            "title": "Cable External Rotation",
-            "sets": 4,
-            "top_weight_kg": 3.75,
-            "top_reps": 15
-          },
-          {
-            "title": "Seated Cable Row - V Grip (Cable)",
-            "sets": 4,
-            "top_weight_kg": 65,
-            "top_reps": 8
-          },
-          {
-            "title": "Pull Up (Weighted)",
-            "sets": 4,
-            "top_weight_kg": 10,
-            "top_reps": 8
-          },
-          {
-            "title": "Single Arm Cable Row",
-            "sets": 4,
-            "top_weight_kg": 32.5,
-            "top_reps": 8
-          },
-          {
-            "title": "Iso-Lateral Row (Machine)",
-            "sets": 2,
-            "top_weight_kg": 40,
-            "top_reps": 7
-          },
-          {
-            "title": "Face Pull",
-            "sets": 2,
-            "top_weight_kg": 30,
-            "top_reps": 12
-          },
-          {
-            "title": "Lat Pulldown (Cable)",
-            "sets": 3,
-            "top_weight_kg": 70,
-            "top_reps": 8
-          },
-          {
-            "title": "Preacher Curl (Machine)",
-            "sets": 2,
-            "top_weight_kg": 40,
-            "top_reps": 10
-          }
-        ]
       }
     ],
     "increments": {
@@ -636,7 +630,7 @@
       "Seated Cable Row - V Grip (Cable)": {
         "increment_kg": 5,
         "source": "history",
-        "changes_used": 20,
+        "changes_used": 21,
         "category_default_kg": 2.5
       },
       "Seated Incline Curl (Dumbbell)": {
@@ -1199,8 +1193,8 @@
       },
       "Single Arm Cable Row": {
         "increment_kg": 2.5,
-        "source": "category-default",
-        "changes_used": 2,
+        "source": "history",
+        "changes_used": 3,
         "category_default_kg": 2.5
       },
       "Bicep Curl (Dumbbell)": {
@@ -1302,7 +1296,7 @@
       "Scaption Raise": {
         "increment_kg": 2.5,
         "source": "category-default",
-        "changes_used": 1,
+        "changes_used": 2,
         "category_default_kg": 2.5
       },
       "Bench Press (Dumbbell)": {
@@ -1328,35 +1322,33 @@
         "source": "category-default",
         "changes_used": 0,
         "category_default_kg": 2.5
+      },
+      "Iso-Lateral High Row (Machine)": {
+        "increment_kg": 2.5,
+        "source": "category-default",
+        "changes_used": 0,
+        "category_default_kg": 2.5
       }
     },
     "rest": {
       "flag": "You've trained 4 days in a row and recent average RPE is unknown (no RPE logged). Consider a rest day before your next session."
     },
     "stretches": [
-      "Standing or seated forward fold, 3x30s",
-      "Standing quad stretch, 3x30s per side"
+      "Hanging lat stretch or child's pose reach, 2-3x30s",
+      "Wall bicep stretch (arm extended, palm on wall, rotate away)"
     ],
     "volume": {
-      "other": 62,
+      "other": 70,
       "chest": 77,
       "shoulders": 42,
       "triceps": 23,
-      "back": 78,
-      "biceps": 51,
+      "back": 99,
+      "biceps": 57,
       "quads": 50,
       "hamstrings": 17
     },
     "compound_history": {
       "Bench Press (Barbell)": [
-        {
-          "date": "2026-09-29",
-          "top_weight_kg": 125,
-          "reps": 1,
-          "sets": 6,
-          "avg_rpe": null,
-          "est_1rm_kg": 129.2
-        },
         {
           "date": "2026-10-06",
           "top_weight_kg": 115,
@@ -1664,14 +1656,8 @@
     "streak": {
       "current_streak_weeks": 14,
       "sessions_per_good_week": 3,
-      "current_week_sessions": 0,
+      "current_week_sessions": 1,
       "weeks": [
-        {
-          "year": 2026,
-          "week": 41,
-          "sessions": 4,
-          "good": true
-        },
         {
           "year": 2026,
           "week": 42,
@@ -1737,6 +1723,12 @@
           "week": 52,
           "sessions": 3,
           "good": true
+        },
+        {
+          "year": 2026,
+          "week": 53,
+          "sessions": 1,
+          "good": false
         }
       ]
     },
@@ -2037,6 +2029,15 @@
         "reps": 12,
         "est_1rm_kg": 84.0,
         "date": "2026-03-13"
+      },
+      {
+        "exercise": "Iso-Lateral High Row (Machine)",
+        "category": "back",
+        "is_compound": false,
+        "weight_kg": 65,
+        "reps": 8,
+        "est_1rm_kg": 82.3,
+        "date": "2026-12-28"
       },
       {
         "exercise": "Iso-Lateral Chest Press (Machine)",
@@ -2687,6 +2688,15 @@
         "date": "2026-08-18"
       },
       {
+        "exercise": "Cable Twist (Up to down)",
+        "category": "other",
+        "is_compound": false,
+        "weight_kg": 12.5,
+        "reps": 15,
+        "est_1rm_kg": 18.8,
+        "date": "2026-12-28"
+      },
+      {
         "exercise": "Decline Crunch (Weighted)",
         "category": "other",
         "is_compound": false,
@@ -2721,15 +2731,6 @@
         "reps": 20,
         "est_1rm_kg": 16.7,
         "date": "2026-11-08"
-      },
-      {
-        "exercise": "Cable Twist (Up to down)",
-        "category": "other",
-        "is_compound": false,
-        "weight_kg": 12.5,
-        "reps": 10,
-        "est_1rm_kg": 16.7,
-        "date": "2026-12-22"
       },
       {
         "exercise": "Back Extension (Weighted Hyperextension)",
@@ -2777,6 +2778,15 @@
         "date": "2026-12-15"
       },
       {
+        "exercise": "Scaption Raise",
+        "category": "other",
+        "is_compound": false,
+        "weight_kg": 5,
+        "reps": 12,
+        "est_1rm_kg": 7.0,
+        "date": "2026-12-28"
+      },
+      {
         "exercise": "Trazione (Con Peso Aggiunto)",
         "category": "other",
         "is_compound": false,
@@ -2784,15 +2794,6 @@
         "reps": 7,
         "est_1rm_kg": 6.2,
         "date": "2025-10-23"
-      },
-      {
-        "exercise": "Scaption Raise",
-        "category": "other",
-        "is_compound": false,
-        "weight_kg": 4,
-        "reps": 12,
-        "est_1rm_kg": 5.6,
-        "date": "2026-12-09"
       },
       {
         "exercise": "Pull Up",
@@ -2805,16 +2806,16 @@
       }
     ],
     "day_type": {
-      "inferred": "Legs",
+      "inferred": "Pull",
       "soundtrack": {
-        "album": "To Pimp a Butterfly",
-        "artist": "Kendrick Lamar"
+        "album": "My Beautiful Dark Twisted Fantasy",
+        "artist": "Kanye West"
       }
     },
     "volume_battle": {
       "by_day_type": {
         "Push": 142,
-        "Pull": 129,
+        "Pull": 156,
         "Legs": 67
       },
       "groups": {
